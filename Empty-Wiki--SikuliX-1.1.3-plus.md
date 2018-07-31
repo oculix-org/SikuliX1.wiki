@@ -10,7 +10,7 @@ The quick brown fox jumps over the lazy dog.
 * The quick brown fox jumps over the lazy dog.
 ### The quick brown fox jumps over the lazy dog
 **The quick brown fox jumps over the lazy dog.**<br>
-_The quick brown fox jumps over the very lazy dog._
+_The quick brown fox jumps over the very, very lazy dog._
 ***
 This area is used for testing the revised text feature of SikuliX 1.1.4+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
