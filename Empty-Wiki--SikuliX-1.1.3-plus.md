@@ -11,3 +11,9 @@ The quick brown fox jumps over the lazy dog.
 ### The quick brown fox jumps over the lazy dog
 **The quick brown fox jumps over the lazy dog.**<br>
 _The quick brown fox jumps over the lazy dog._
+***
+This area is used for testing the revised text feature of SikuliX 1.1.4+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+![](https://github.com/RaiMan/SikuliX1-Docs/blob/master/src/main/resources/docs/source/apple.png)
