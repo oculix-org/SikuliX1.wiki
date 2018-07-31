@@ -1,5 +1,13 @@
-This repo will not have a Wiki.
+This repo will not have a Wiki. ... but you might look at the [frozen repo of versions up to 1.1.2](https://github.com/RaiMan/SikuliX-2014/wiki) 
 
-... but there might be some valuable information available in the Wiki of the frozen repo of versions up to 1.1.2:
-
-[Wiki for SikuliX1](https://github.com/RaiMan/SikuliX-2014/wiki) 
+***
+This area is used for testing the revised text feature of SikuliX 1.1.4+
+# The quick brown fox jumps over the lazy dog
+The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog.<br>
+The quick brown fox jumps over the lazy dog.
+## The quick brown fox jumps over the lazy dog
+* The quick brown fox jumps over the lazy dog.
+* The quick brown fox jumps over the lazy dog.
+### The quick brown fox jumps over the lazy dog
+**The quick brown fox jumps over the lazy dog.**<br>
+_The quick brown fox jumps over the lazy dog._
