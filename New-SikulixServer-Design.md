@@ -2,24 +2,29 @@
 To start SikulixServer from a command line:  
 `java -jar sikulix.jar -s -g groups-config -x ip-config`  
 
-`-g groups-config` will be detailed later [Groups](#groups)
-`-x ip-config` will be detailed later [Security](#security)
+ - `-g groups-config` will be detailed later in [Groups](#groups)
+ - `-x ip-config` will be detailed later in [Security](#security)
 
 ## Groups
-A group represents a folder location or more general a location somewhere in the world. (only local folder location currently)  
-SikulixServer accesses resources through  a group.  
+A group represents a folder location or more general a location somewhere in the world.   
+Currently only local folders on the server machine are supported.  
+SikulixServer only accesses resources located inside a group.
 
-Group configuration is given at SikulixServer starting.  
+Group configuration is given at SikulixServer startup.  
 There are three ways to do this.
 * `-g folder-spec` :: sets the default location
 * `-g someFile[.txt]` :: contains lines group-name : folderspec, first line defines the default
 * `-g someFile.json` :: same as JSON
 
-A default group (default location) is that is implicitly referenced when /groups is omitted in some commands described later.
+The default group (default location) is implicitly referenced when `/groups` is omitted in a command.
 
-## Commands (REST-Like API)
+## Commands (RESTful API)
+[We are respecting the recommendations from here](https://restfulapi.net/).   
 ### Scripts
-This command must be preceded by **/groups**. However, if omitted, the default group is assumed to be preceded.
+
+* This command might be preceded by **/groups/:name**. If omitted, the default group is assumed.   
+`/groups/:name/scripts/...`
+
 * `/scripts`  
 Represents the available scripts in the group.  
 `GET` - Return a list of available scripts in the group.  
@@ -29,42 +34,47 @@ Represents the named script.
 `GET` - Returns info about the named script.
 
 * `/scripts/:name/run?args=:args`  
-A controller that executes the named script.   
-`GET/POST` - Executes the script synchronously and waits for it to finish before returning. Create a new task implicitly as this request is also going to be queued in.
+**Synchronous execution:** A controller that executes the named script.   
+`GET/POST` - Executes the script synchronously and waits for it to finish before returning.   
+Creates a new task implicitly as this request is also going to be queued first.
 
-* `/scripts/:name/tasks?args=:args`  
-Represents the named script's tasks.  
-`POST` - Creates a new task which runs the given script and returns a task object. (asynchronous)  
+* `/scripts/:name/task?args=:args`  
+**Asynchronous execution:** Represents the named script as a tasks.   
+The script execution is queued and the server returns immediately. 
+The client is responsible to evaluatethe task state later using a [task command](#tasks). 
+`POST` - Creates a new task which is queued and returns a task object.  
 
 ### Groups
-This command can only be used at the first path.
+This command can only be used as the first path.
 * `/groups`  
 Represents the available groups.  
 `GET` - Returns a list of available groups.  
 
 * `/groups/:name`  
 Represents the named group.  
-`GET` - Returns the subtree (folder only) in the group.
+`GET` - Returns the subtree (folders and contained scripts) in the group.
 
 ### Tasks
-This command can be preceded by **/scripts**. In that case, only the tasks for the script are referenced.
+This command can be preceded by **/scripts/:name** or **/groups/:name/scripts/:name**.   
+In that case, only the tasks for that script are referenced.
 * `/tasks`  
-Represents the tasks.  
-`GET` - Returns a list of tasks.  
+Represents the tasks (already finished, running, still queued and/or cancelled).  
+`GET` - Returns a list of tasks (task objects)  
 
 * `/tasks/:id`  
-Represents the task of ID.  
-`GET` - Returns the task of ID. 
+Represents the task with the ID, which was returned with the task object when created before.  
+`GET` - Returns information about the task with the ID. 
 
 * `/tasks/:id/cancel`  
-A controller that cancels the task of ID.   
+A controller that cancels the task with the ID (only if still queued).   
 `PUT` - Cancels the task of ID. 
 
 ### Server Controllers
 This command can only be used at the first path.
 * `GET/POST /pause`  
-Finishes the currently running script and pauses further script execution.   
-Calls to run after pause should give some 4xx error to indicate that the server is in pause mode. Asynchronous runs can still be placed in the task queue.
+Pauses the script execution after the currently running script ends.   
+Calls to run after pause should give some 4xx error to indicate that the server is in pause mode.   
+Asynchronous runs can still be placed in the task queue.
 
 * `GET/POST /resume`  
 Resumes script execution.
@@ -73,7 +83,13 @@ Resumes script execution.
 Stops SikulixServer.
 
 ## Security
-SikulixServer do the source IP checking.  
-Have the user define a list of allowed remote IPs. (Only localhost by default). _* configuration is undecided._  
+SikulixServer does a source IP checking (Only localhost by default).
+ 
+A list of allowed remote IPs might be given at server startup:   
+There are three ways to do this.
+* `-x one-IP` :: allow localhost and this given IP
+* `-x someFile[.txt]` :: contains IPs one per line, that are allowed request sources
+* `-x someFile.json` :: same as JSON
+
 If the user is using a reverse proxy he can just leave this setting on localhost and implement access restrictions there.
 
