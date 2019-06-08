@@ -39,9 +39,9 @@ Represents the named script.
 Creates a new task implicitly as this request is also going to be queued first.
 
 * `/scripts/:name/task?args=:args`  
-**Asynchronous execution:** Represents the named script as a tasks.   
-The script execution is queued and the server returns immediately. 
-The client is responsible to evaluatethe task state later using a [task command](#tasks). 
+**Asynchronous execution:** Represents the named script as a task in the queue to be executed later.  
+The script execution is queued and the server returns immediately.   
+The client is responsible to evaluate the task state later using a [task command](#tasks).   
 `POST` - Creates a new task which is queued and returns a task object.  
 
 ### Groups
@@ -73,6 +73,7 @@ A controller that cancels the task with the ID (only if still queued).
 This command can only be used at the first path.
 * `GET/POST /pause`  
 Pauses the script execution after the currently running script ends.   
+(*There might also come a feature to gracefully stop a running script*)  
 Calls to run after pause should give some 4xx error to indicate that the server is in pause mode.   
 Asynchronous runs can still be placed in the task queue.
 
