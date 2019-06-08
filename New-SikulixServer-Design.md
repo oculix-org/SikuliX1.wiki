@@ -1,8 +1,9 @@
 ## Starting
 To start SikulixServer from a command line:  
-`java -jar sikulix.jar -s -g groups-config`  
+`java -jar sikulix.jar -s -g groups-config -x ip-config`  
 
 `-g groups-config` will be detailed later [Groups](#groups)
+`-x ip-config` will be detailed later [Security](#security)
 
 ## Groups
 A group represents a folder location or more general a location somewhere in the world. (only local folder location currently)  
