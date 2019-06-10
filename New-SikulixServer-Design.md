@@ -5,7 +5,7 @@ To start SikulixServer from a command line:
  `java -jar sikulix.jar -s [ [ip] [:port] ] [-g groups-config] [-x ip-config]`   
 (one might also use `sikulixapi.jar`)
 
- - `-s [ [ip] [:port] ]` listening on ip:port (default is localhost:50001)
+ - `-s [ [ip] [[:| ]port] ]` listening on ip and port (default is 0.0.0.0 and 50001)
  - `-g groups-config` will be detailed later in [Groups](#groups)
  - `-x ip-config` will be detailed later in [Security](#security)
 
