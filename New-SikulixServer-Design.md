@@ -1,3 +1,5 @@
+[This is based on this discussion](https://github.com/RaiMan/SikuliX1/issues/130)
+
 ## Starting
 To start SikulixServer from a command line:  
 `java -jar sikulix.jar -s -g groups-config -x ip-config`  
@@ -93,4 +95,3 @@ There are three ways to do this.
 * `-x someFile.json` :: same as JSON
 
 If the user is using a reverse proxy he can just leave this setting on localhost and implement access restrictions there.
-
