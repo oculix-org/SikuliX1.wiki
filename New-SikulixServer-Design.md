@@ -20,7 +20,11 @@ There are three ways to do this.
 * `-g someFile[.txt]` :: contains lines group-name : folderspec, first line defines the default
 * `-g someFile.json` :: same as JSON
 
-The default group (default location) is implicitly referenced when `/groups` is omitted in a command.
+The default group (default location) is implicitly referenced when `/groups` is omitted in a command. If no default location is given, it is taken as the current working folder.
+
+Folder and file names are interpreted as:
+ - absolute as is
+ - relativ as inside the current working folder
 
 ## Commands (RESTful API)
 [We are respecting the recommendations from here](https://restfulapi.net/).   
@@ -97,3 +101,7 @@ There are three ways to do this.
 * `-x someFile.json` :: same as JSON
 
 If the user is using a reverse proxy he can just leave this setting on localhost and implement access restrictions there.
+
+File names are interpreted as:
+ - absolute as is
+ - relativ as inside the current working folder
