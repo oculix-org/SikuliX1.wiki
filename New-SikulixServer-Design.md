@@ -26,6 +26,15 @@ Folder and file names are interpreted as:
  - absolute as is
  - relativ as inside the current working folder
 
+Accepted entries in the groups text-file:
+ - first line may only be a folder spec (default group)
+ - group folder
+ - group:folder
+ - group=folder
+ - group and folder might have surrounding spaces
+ - group names or folder specs containing spaces are not allowed
+ - if the given folder does not exist in the filesystem at server start, the entry is silently ignored
+
 ## Commands (RESTful API)
 [We are respecting the recommendations from here](https://restfulapi.net/).   
 ### Scripts
