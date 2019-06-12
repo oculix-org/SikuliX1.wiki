@@ -17,11 +17,10 @@ The server will always listen on `localhost:port`.
 Valid examples for IP:port:
  - `192.168.10.1 50010` -> 192.168.10.1:50010
  - `192.168.10.1:50010` -> 192.168.10.1:50010
- - `192.168.10.1` -> 192.168.10.1:50001
  - `50010` -> 0.0.0.0:50010 (single numeric value)
  - `:50010` -> 0.0.0.0:50010
 
-For IPv6 you should use one of the two variants:   
+For IPv6 one has to use one of the two variants:   
 ( :: here stands for any valid IPv6 address)
  - `:: 50010` -> [0:0:0:0:0:0:0:0]:50010
  - `[::]:50010` -> [0:0:0:0:0:0:0:0]:50010
