@@ -11,6 +11,18 @@ The server will always listen on `localhost:port`.
  - `-g groups-config` will be detailed later in [Groups](#groups)
  - `-x ip-config` will be detailed later in [Security](#security)
 
+Valid examples for -s:
+ - `-s 192.168.10.1 50010` -> 192.168.10.1:50010
+ - `-s 192.168.10.1:50010` -> 192.168.10.1:50010
+ - `-s 192.168.10.1` -> 192.168.10.1:50001
+ - `-s 50010` -> 0.0.0.0:50010
+ - `-s :50010` -> 0.0.0.0:50010
+
+For IPv6 you should use one of the two variants:
+( :: here stands for any valid IPv6 address)
+ - `-s :: 50010` -> [0:0:0:0:0:0:0:0]:50010
+ - `-s [::]:50010` -> [0:0:0:0:0:0:0:0]:50010
+
 ## Groups
 A group represents a folder location or more general a location somewhere in the world.   
 Currently only local folders on the server machine are supported.  
