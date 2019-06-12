@@ -7,7 +7,10 @@ To start SikulixServer from a command line:
 
 The server will always listen on `localhost:port`.
 
- - `-s [ [ip][[:| ]port] ]` listening on ip and port (default is 0.0.0.0 and 50001)
+ - `-s` 
+   - `-s [ [ip][[:| ]port] ]` listening on ip and port (default is 0.0.0.0 and 50001)
+   - `-s file` path to a text file containing more than one IP:port per line   
+     file-path either relativ inside the current working folder or absolute
  - `-g groups-config` will be detailed later in [Groups](#groups)
  - `-x ip-config` will be detailed later in [Security](#security)
 
