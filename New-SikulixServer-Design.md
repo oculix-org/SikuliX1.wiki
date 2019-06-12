@@ -18,7 +18,7 @@ Valid examples for -s:
  - `-s 50010` -> 0.0.0.0:50010
  - `-s :50010` -> 0.0.0.0:50010
 
-For IPv6 you should use one of the two variants:
+For IPv6 you should use one of the two variants:   
 ( :: here stands for any valid IPv6 address)
  - `-s :: 50010` -> [0:0:0:0:0:0:0:0]:50010
  - `-s [::]:50010` -> [0:0:0:0:0:0:0:0]:50010
