@@ -99,8 +99,8 @@ Represents the task with the ID, which was returned with the task object when cr
 `GET` - Returns information about the task with the ID. 
 
 * `/tasks/:id/cancel`  
-A controller that cancels the task with the ID (only if still queued).   
-`PUT` - Cancels the task of ID. 
+A controller that removes the task with the ID from the queue or stops it gracefully if it is running.   
+`PUT` - Cancels/Stops the task with ID. 
 
 ### Server Controllers
 This command can only be used at the first path.
