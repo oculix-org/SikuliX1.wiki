@@ -106,7 +106,6 @@ A controller that removes the task with the ID from the queue or stops it gracef
 This command can only be used at the first path.
 * `GET/POST /pause`  
 Pauses the script execution after the currently running script ends.   
-(*There might also come a feature to gracefully stop a running script*)  
 Calls to run after pause should give some 4xx error to indicate that the server is in pause mode.   
 Asynchronous runs can still be placed in the task queue.
 
