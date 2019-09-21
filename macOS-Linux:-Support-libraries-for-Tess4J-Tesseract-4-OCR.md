@@ -2,7 +2,7 @@ This information applies to SikuliX 1.1.4+ (builds #382+, snapshots from late 20
 
 If you got here automatically, then you have tried to use one of the SikuliX OCR features and got an error telling you, that the library `libtesseract` is missing.
 
-In the IDE it looks like this:
+In the IDE it looks something like this:
 ```
 [error] TextRecognizer: start: Tesseract library not found (libtesseract.dylib version 4.1.0)
 [error] Save your work, correct the problem and restart the IDE!
@@ -14,3 +14,38 @@ line: module ( function ) statement
 2: main (  <module> )     TextOCR.start()
 [error] --- Traceback --- end --------------
 ```
+
+The reason behind: The native libraries of the Tesseract package are no longer bundled with SikuliX, but have to be installed on macOS and Linux by the SikuliX user himself.
+
+***
+
+**macOS**
+
+***
+The recommendation is to install [Homebrew](https://brew.sh), which should not make any problems on recent macOS versions.
+
+Get the Tesseract installation by just running this in a Terminal window:
+
+`brew install tesseract`
+
+After successful completion run this in the terminal window:
+
+`tesseract -v`
+
+and you should get something like this:
+```
+tesseract 4.1.0
+ leptonica-1.78.0
+  libgif 5.1.4 : libjpeg 9c : libpng 1.6.37 : libtiff 4.0.10 : zlib 1.2.11 : libwebp 1.0.3 : libopenjp2 2.3.1
+...
+```
+The above is tested with success on macOS 10.14
+
+One might try with `macPorts` also, if this is already used on the system.
+
+***
+
+**Linux**
+
+***
+
