@@ -19,16 +19,18 @@ The reason behind: The native libraries of the Tesseract package are no longer b
 
 ***
 
-**macOS**
+**Tesseract for macOS**
 
 ***
-The recommendation is to install [Homebrew](https://brew.sh), which should not make any problems on recent macOS versions.
+The recommendation is to install [Homebrew](https://brew.sh) as package manager, which should not make any problems on recent macOS versions (tested with success on macOS 10.14).
 
 Get the Tesseract installation by just running this in a Terminal window:
 
 `brew install tesseract`
 
-After successful completion run this in the terminal window:
+One might try with `macPorts` also, if this is already used on the system (not tested).
+
+After successful installation of Tesseract run this in the terminal window:
 
 `tesseract -v`
 
@@ -39,9 +41,6 @@ tesseract 4.1.0
   libgif 5.1.4 : libjpeg 9c : libpng 1.6.37 : libtiff 4.0.10 : zlib 1.2.11 : libwebp 1.0.3 : libopenjp2 2.3.1
 ...
 ```
-The above is tested with success on macOS 10.14
-
-One might try with `macPorts` also, if this is already used on the system.
 
 ***
 
