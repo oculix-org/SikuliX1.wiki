@@ -41,7 +41,7 @@ tesseract 4.1.0
   libgif 5.1.4 : libjpeg 9c : libpng 1.6.37 : libtiff 4.0.10 : zlib 1.2.11 : libwebp 1.0.3 : libopenjp2 2.3.1
 ...
 ```
-This might work as wll with other package managers like MacPorts, Finch, ..., but is not tested.
+This might work as well with other package managers like MacPorts, Finch, ..., but is not tested.
 
 ***
 
