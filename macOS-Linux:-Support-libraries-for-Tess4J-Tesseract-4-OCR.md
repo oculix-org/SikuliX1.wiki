@@ -41,10 +41,44 @@ tesseract 4.1.0
   libgif 5.1.4 : libjpeg 9c : libpng 1.6.37 : libtiff 4.0.10 : zlib 1.2.11 : libwebp 1.0.3 : libopenjp2 2.3.1
 ...
 ```
+This might work as wll with other package managers like MacPorts, Finch, ..., but is not tested.
 
 ***
 
-**Linux**
+**Tesseract for Linux**
 
 ***
+
+You have to check, wether for your Linux flavour a package Tesseract is available, that installs the version 4.1.0 libraries, which are needed with the current latest SikuliX 1.1.4.
+
+**The following applies to and is tested with Ubuntu 18.04**
+
+At time of writing (late September 2019) there is still only a package Tesseract 4.0.0 available, which does not work.
+
+The following worked on Ubuntu 18.04: 
+
+(from: https://launchpad.net/~alex-p/+archive/ubuntu/tesseract-ocr)
+```
+sudo add-apt-repository ppa:alex-p/tesseract-ocr
+sudo apt-get update
+sudo apt install tesseact-ocr
+sudo apt install libtesseract-dev
+sudo ldconfig
+```
+After successful installation of Tesseract run this in the terminal window:
+
+`tesseract -v`
+
+and you should get something like this:
+```
+tesseract 4.1.0
+ leptonica-1.78.0
+  libgif 5.1.4 : libjpeg 8d (libjpeg-turbo 1.5.2) : libpng 1.6.34 : libtiff 4.0.9 : zlib 1.2.11 : libwebp 0.6.1 : libopenjp2 2.3.0
+``` 
+
+... and there should exist the following library:
+`/usr/lib/x86_64-linux-gnu/libtesseract.so.4.0.1`
+
+**For other Linux flavours you have to find a similar way or walk the stony way of building from source.**
+
 
