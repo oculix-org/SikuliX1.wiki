@@ -28,8 +28,6 @@ Get the Tesseract installation by just running this in a Terminal window:
 
 `brew install tesseract`
 
-One might try with `macPorts` also, if this is already used on the system (not tested).
-
 After successful installation of Tesseract run this in the terminal window:
 
 `tesseract -v`
