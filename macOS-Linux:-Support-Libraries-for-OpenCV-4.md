@@ -26,9 +26,11 @@ The reason behind: The native libraries of the OpenCV package are no longer bund
 **OpenCV for macOS**
 
 ***
+A little background: Only the library `opencv_javaXXX.dylib` (bridge from Java to the openCV feature libraries) is bundled as a convenience, since currently in the net it is not available ready to install and is a bit complex to create. So only the openCV feature libraries have to be installed by the SikuliX user himself.
+
 The recommendation is to install [Homebrew](https://brew.sh) as package manager, which should not make any problems on recent macOS versions (tested with success on macOS 10.14).
 
-Get the OpenCV installation by just running this in a Terminal window:
+Get the OpenCV package installation by just running this in a Terminal window:
 
 `brew install opencv`
 
