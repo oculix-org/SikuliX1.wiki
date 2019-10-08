@@ -4,6 +4,19 @@ If you got here automatically, then you have tried to use one of the SikuliX ima
 
 In the IDE it looks something like this:
 ```
+[error] RunTime:loadLib: libopencv_java411.dylib (failed) probably dependent libs missing:
+/Users/raimundhocke/Library/Application Support/Sikulix/SikulixLibs/libopencv_java411.dylib: dlopen(/Users/raimundhocke/Library/Application Support/Sikulix/SikulixLibs/libopencv_java411.dylib, 1): Library not loaded: @rpath/libopencv_ml.4.1.dylib
+  Referenced from: /Users/raimundhocke/Library/Application Support/Sikulix/SikulixLibs/libopencv_java411.dylib
+  Reason: image not found
+[error] Save your work, correct the problem and restart the IDE!
+[error] see: https://github.com/RaiMan/SikuliX1/wiki/macOS-Linux:-Support-Libraries-for-OpenCV-4
+TERMINATING: problem with native library: libopencv_java411.dylib
+[error] script [ testText ] stopped with error in line 2
+[error] java.lang.ExceptionInInitializerError ( java.lang.ExceptionInInitializerError )
+[error] --- Traceback --- error source first
+line: module ( function ) statement 
+2: main (  <module> )     tr = TextOCR.start()
+[error] --- Traceback --- end --------------
 ```
 
 The reason behind: The native libraries of the OpenCV package are no longer bundled with SikuliX, but have to be installed on macOS and Linux by the SikuliX user himself.
