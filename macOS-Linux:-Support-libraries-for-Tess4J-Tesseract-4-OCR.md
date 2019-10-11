@@ -75,6 +75,7 @@ tesseract 4.1.0
 ``` 
 
 ... and there should exist the following library:
+
 `/usr/lib/x86_64-linux-gnu/libtesseract.so.4.0.1`
 
 **For other Linux flavours you have to find a similar way or walk the stony way of building from source.**
