@@ -1,4 +1,4 @@
-This information applies to SikuliX 1.1.4+ (builds #???+, snapshots from 2019-??-??+)
+This information applies to SikuliX 2.1.0-SNAPSHOT (builds #???+, snapshots from 2019-??-??+)
 
 If you got here automatically, then you have tried to use one of the SikuliX image search features and got an error telling you, that the library `libopencv` is missing or has problems with dependencies.
 
