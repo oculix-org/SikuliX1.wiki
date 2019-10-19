@@ -16,7 +16,7 @@ OpenJDK 64-Bit Server VM (build 13.0.1+9, mixed mode, sharing)
 ```
 
 If it does not work, follow these steps, to make a Java OpenJDK ready on your system:
-1. download the package [macOS / x64	tar.gz](https://jdk.java.net/13/)
+1. download the package [macOS / x64	tar.gz](https://jdk.java.net/13/) from `jdk.java.net`
 2. unzip/untar (right click and open with standard app)
 3. you get a folder like `jdk-13.0.1.jdk`
 4. move this folder to the system folder `/Library/Java/JavaVirtualMachines`
