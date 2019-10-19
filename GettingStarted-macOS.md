@@ -1,4 +1,6 @@
-The information was created and validated on/after **October 19th 2019**<br>
+This information is for SikuliX versions 2.0.0 and later
+
+It was created and validated on/after **October 19th 2019**<br>
 on **macOS Catalina Version 10.15**
 
 ### Step 1: Java
@@ -22,11 +24,13 @@ If it does not work, follow these steps, to make a Java OpenJDK ready on your sy
 4. move this folder to the system folder `/Library/Java/JavaVirtualMachines`
 5. the above test should now work 
 
+... or use any other workflow, that leads to a valid Java 8+ installation and lets you successfully run `java -version`. 
+
 ### Step 2: Support for image search (OpenCV)
 The [OpenCV native libraries](https://opencv.org/) are needed for SikuliX's image search and other features.
 
 **Up to SikuliX version 2.0.x:**<br>
-there is nothing to do, since the libraries (OpenCV version 3.4.2) are bundled with SikuliX and exported automatically for usage at runtime.
+there is nothing to do for you, since the libraries (OpenCV version 3.4.2) are bundled with SikuliX and exported automatically for usage at runtime.
 
 **For SikuliX version 2.1.x and higher:**<br>
 you have to create a valid OpenCV installation before you can use SikuliX with all its features. If this is not done before the first use of SikuliX, it will terminate abnormally and present information, what has to be done.
