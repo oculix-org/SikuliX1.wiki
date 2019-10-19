@@ -1,4 +1,4 @@
-This information applies to SikuliX 1.1.4+ (builds #382+, snapshots from late 2019-09...+)
+This information applies to SikuliX version 2.0.0, 2.1.0-SNAPSHOT (#398+) and 1.1.4-SNAPSHOT (#382+).
 
 If you got here automatically, then you have tried to use one of the SikuliX OCR features and got an error telling you, that the library `libtesseract` is missing.
 
