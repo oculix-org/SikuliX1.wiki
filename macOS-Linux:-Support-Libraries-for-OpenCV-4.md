@@ -40,6 +40,8 @@ After successful installation of opencv, try again with SikuliX.
 
 This might work as well with other package managers like MacPorts, Finch, ..., but is not tested.
 
+... and of course you can do it by building from the sources.
+
 ***
 
 **OpenCV for Linux**
@@ -47,6 +49,8 @@ This might work as well with other package managers like MacPorts, Finch, ..., b
 ***
 
 You have to check, wether for your Linux flavour a package OpenCV is available, that provides the version 4.1.x libraries. Make sure a link to the `libopencv_java.so` is available in your loader path.
+
+In doubt you have to provide it by building from the sources.
 
 **The following applies to and is tested with Ubuntu 18.04**
 
