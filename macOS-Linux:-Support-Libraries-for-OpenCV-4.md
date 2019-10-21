@@ -1,4 +1,4 @@
-This information applies to SikuliX 2.1.0-SNAPSHOT (builds #399+, snapshots from 2019-10-20+)
+This information applies to SikuliX 2.1.0-SNAPSHOT (builds #400+, snapshots from 2019-10-21+)
 
 If you got here automatically, then you have tried to use one of the SikuliX image search or text OCR features and got an error telling you, that the library `libopencv` is missing or has problems with dependencies.
 
