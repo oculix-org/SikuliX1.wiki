@@ -1,6 +1,8 @@
 [This is based on this discussion](https://github.com/RaiMan/SikuliX1/issues/130)
 
-Implementation in branch: `dev-SX-Server`
+Implementation in branch: `master` since Octobre 26th 2019 (build #423+ / API snaphots)
+
+Be aware: experimental - feedback welcome
 
 ## Starting
 To start SikulixServer from a command line:  
