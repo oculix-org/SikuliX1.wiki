@@ -1,5 +1,5 @@
 ### --- Version 2.0.1
-- [FIXED: IDE: error handling with "delete images on save" (missing string delimiter) - fixes #231](https://github.com/RaiMan/SikuliX1/commit/205b231cd1efe38afc57ea1acd90c38113aaa861)
+- [CHANGED: IDE: error handling with "delete images on save" (missing string delimiter) - fixes #231](https://github.com/RaiMan/SikuliX1/commit/205b231cd1efe38afc57ea1acd90c38113aaa861)
 - [FIXED: Handle the ocassionally occuring ClassNotFoundException on cleanUp ](https://github.com/RaiMan/SikuliX1/commit/c856f5097c83232b4cf52f25a0b3877e180efc06)
 - [FIXED: Correctly synchronize UI and other threads when opening a SX popup (IDE hang-up on save - issue #229)](https://github.com/RaiMan/SikuliX1/commit/f09c03b0a32beee02254b4f68bfb06bb48c6744a)
 - [CHANGED: IDE: capture: Add some delay to give IDE some time to vanish.](https://github.com/RaiMan/SikuliX1/commit/be7f1c10aa936757edc226b6fd16677944392ab0)
