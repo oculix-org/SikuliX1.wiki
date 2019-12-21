@@ -1,4 +1,14 @@
 ### --- Version 2.0.2
+- [FIXED: issue #271: Windows: App.Open() did not work, if .exe given as parameter from commandline](https://github.com/RaiMan/SikuliX1/commit/adbcec1f7d9ca0016ba062176d5b9e6696a1bb18)
+- [FIXED: issue #270: observe: setActive/setInactive did not work](https://github.com/RaiMan/SikuliX1/commit/60f3993201ccfb398a9a463a2f05839359688332)
+- [FIXED: session restore script: hang up when restore not possible (e.g. Jython missing for python script)](https://github.com/RaiMan/SikuliX1/commit/142e2a4d1562bf10aee1491c6789aafd6144a06a)
+- [FIXED: Use getScreen() instead of this.scr in Region.](https://github.com/RaiMan/SikuliX1/commit/d1857e7c0f11b415a4c2d41f6135351475f567de)
+- [FIXED: Use reflection8 instead of reflection to get rid of Guava](https://github.com/RaiMan/SikuliX1/commit/035e2cf5cd08f23feedd0b4ae5a69bf846236297)
+- [FIXED: Do not use String.format() in Debug.log() if no args are given](https://github.com/RaiMan/SikuliX1/commit/16c7ced78b200b027b9756b6daad83391289d753)
+- [CHANGED: Pattern/Image::create(URL): should terminate qualified (SikuliXception), if a resource could not be located (not simply a NPE)](https://github.com/RaiMan/SikuliX1/commit/561a023020ff209a7223e11774d6c9ca497bdeef)
+- [CHANGED: Finder::hasNext(): maxCount should be int](https://github.com/RaiMan/SikuliX1/commit/06b5b98aca0ee93ee2d7f348f0c7eede84dfb1cc)
+- [CHANGED: issue #215: API in Java project: -Dsikuli.Debug=x is recognized](https://github.com/RaiMan/SikuliX1/commit/6c6f78603a21fb62c937bb7e3689a0622bca07c2)
+- [ADDED: Highlight: allow to show with frame only (transparent): Settings.HighlightTransparent = true (default: false)](https://github.com/RaiMan/SikuliX1/commit/23dffde600231cd9e6da5f6bb062a1cea5270098)
 ### --- Version 2.0.1
 - [CHANGED: IDE: error handling with "delete images on save" (missing string delimiter) - fixes #231](https://github.com/RaiMan/SikuliX1/commit/205b231cd1efe38afc57ea1acd90c38113aaa861)
 - [FIXED: Handle the ocassionally occuring ClassNotFoundException on cleanUp ](https://github.com/RaiMan/SikuliX1/commit/c856f5097c83232b4cf52f25a0b3877e180efc06)
