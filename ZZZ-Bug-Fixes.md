@@ -1,3 +1,4 @@
+### --- Version 2.0.2
 ### --- Version 2.0.1
 - [CHANGED: IDE: error handling with "delete images on save" (missing string delimiter) - fixes #231](https://github.com/RaiMan/SikuliX1/commit/205b231cd1efe38afc57ea1acd90c38113aaa861)
 - [FIXED: Handle the ocassionally occuring ClassNotFoundException on cleanUp ](https://github.com/RaiMan/SikuliX1/commit/c856f5097c83232b4cf52f25a0b3877e180efc06)
