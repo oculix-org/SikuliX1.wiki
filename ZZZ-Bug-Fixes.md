@@ -1,4 +1,6 @@
 ### --- Version 2.0.2
+- [CHANGED: Image.resize: using OpenCV feature - gives better match score (0.99+ instead of 0.96)](https://github.com/RaiMan/SikuliX1/commit/2192b435d0c7aaa00bf0352b5f58cbc206bbd285)
+- FIXED: issues [#144](https://github.com/RaiMan/SikuliX1/issues/144) and [#217](https://github.com/RaiMan/SikuliX1/issues/217): some Problems using class App on Linux (window handling still in early stage) 
 - [FIXED: issue #271: Windows: App.Open() did not work, if .exe given as parameter from commandline](https://github.com/RaiMan/SikuliX1/commit/adbcec1f7d9ca0016ba062176d5b9e6696a1bb18)
 - [FIXED: issue #270: observe: setActive/setInactive did not work](https://github.com/RaiMan/SikuliX1/commit/60f3993201ccfb398a9a463a2f05839359688332)
 - [FIXED: session restore script: hang up when restore not possible (e.g. Jython missing for python script)](https://github.com/RaiMan/SikuliX1/commit/142e2a4d1562bf10aee1491c6789aafd6144a06a)
