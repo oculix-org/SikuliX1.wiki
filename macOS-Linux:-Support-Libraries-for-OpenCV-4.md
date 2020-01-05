@@ -1,4 +1,6 @@
-This information applies to SikuliX 2.1.0-SNAPSHOT (builds #400+, snapshots from 2019-10-21+)
+**This information applies to:**
+- Linux with SikuliX 2.0.x
+- Mac and Linux with SikuliX 2.1.0-SNAPSHOT (builds #400+, snapshots from 2019-10-21+)
 
 If you got here automatically, then you have tried to use one of the SikuliX image search or text OCR features and got an error telling you, that the library `libopencv` is missing or has problems with dependencies.
 
@@ -21,7 +23,7 @@ line: module ( function ) statement
 
 The reason behind: The native libraries of the OpenCV package are no longer bundled with SikuliX, but have to be installed on macOS and Linux by the SikuliX user himself.
 
-**With SikuliX 2.1.0 you need the libraries OpenCV version 4.1.x**
+**With SikuliX 2.1.0+ you need the libraries OpenCV version 4.1.x or later**
 
 ***
 
@@ -48,10 +50,14 @@ This might work as well with other package managers like MacPorts, Finch, ..., b
 
 ***
 
-You have to check, wether for your Linux flavour a package OpenCV is available, that provides the version 4.1.x libraries. Make sure a link to the `libopencv_java.so` is available in your loader path.
+You have to check, wether for your Linux flavour a package OpenCV is available, that provides the needed libraries. Make sure a link to the `libopencv_java.so` is available in your loader path at runtime.
 
 In doubt you have to provide it by building from the sources.
 
-**The following applies to and is tested with Ubuntu 18.04**
+**[For SikuliX 2.0.x look here for instructions (OpenCV 3.x)](https://sikulix-2014.readthedocs.io/en/latest/newslinux.html#getting-the-opencv-support-ready)**
 
-to be continued ...
+For **SikuliX 2.1.0+ you need the OpenCV version 4.1.x (or later)**. Currently there are no prebuilt packages available, so you have to build from source.
+You might follow the before mentioned instructions or search the net.
+
+[This is an example instruction found in the net (contrib stuff not needed)](https://www.learnopencv.com/install-opencv-4-on-ubuntu-18-04/?_gl=1*hzofr5*_ga*YW1wLVA3SkUxdlVEZXduZERmVmJ0c0xIcndKdkdLWWxLVHZ5Z3pGNFFnT2FWd05pM3hLbVluMUFOUE5sMTRfckxvRHk)
+
