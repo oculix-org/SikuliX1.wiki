@@ -1,4 +1,6 @@
 ### --- Version 2.0.2
+- REVISED: saving screenshots to a given path and/or filename [see docs](https://sikulix-2014.readthedocs.io/en/latest/screen.html#capturing-taking-screenshots)
+- REVISED: TextRecognizer/TextOCR: image optimization before OCR now configurable [see PR](https://github.com/RaiMan/SikuliX1/pull/280) and [in the docs](https://sikulix-2014.readthedocs.io/en/latest/textandocr.html#working-with-text-and-using-ocr-features) and [in the wiki](https://github.com/RaiMan/SikuliX1/wiki/How-to-get-the-best-from-OCR-and-text-features)
 - [CHANGED: Image.resize: using OpenCV feature - gives better match score (0.99+ instead of 0.96)](https://github.com/RaiMan/SikuliX1/commit/2192b435d0c7aaa00bf0352b5f58cbc206bbd285)
 - FIXED: issues [#144](https://github.com/RaiMan/SikuliX1/issues/144) and [#217](https://github.com/RaiMan/SikuliX1/issues/217): some Problems using class App on Linux (window handling still in early stage) 
 - [FIXED: issue #271: Windows: App.Open() did not work, if .exe given as parameter from commandline](https://github.com/RaiMan/SikuliX1/commit/adbcec1f7d9ca0016ba062176d5b9e6696a1bb18)
