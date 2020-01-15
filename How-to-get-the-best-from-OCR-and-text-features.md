@@ -2,7 +2,7 @@
 
 to be written ;-)
 
-Just some notes for measures when default doesn't provide good results:
+Just some notes for measures when default doesn't provide good results (@RaiMan needs to add some additional explanations :-)):
 
 * Try legacy engine (OEM 0) together with tessdata from [here](https://github.com/tesseract-ocr/tessdata)
 * Use [tessdata_best](https://github.com/tesseract-ocr/tessdata_best) models instead of tessdata_fast (causes massive performance degradation). Or just use [tessdata](https://github.com/tesseract-ocr/tessdata) which use integerized (faster) versions of tessdata_best without sacrificing too much accuracy.
