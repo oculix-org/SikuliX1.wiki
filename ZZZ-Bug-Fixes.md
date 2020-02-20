@@ -1,3 +1,5 @@
+### --- Version 2.0.3
+- [FIXED: issue [#310](https://github.com/RaiMan/SikuliX1/issues/310): macOS: App.getApps(): ArrayIndexOutOfBoundsException
 ### --- Version 2.0.2
 - REVISED: saving screenshots to a given path and/or filename [see docs](https://sikulix-2014.readthedocs.io/en/latest/screen.html#capturing-taking-screenshots)
 - REVISED: TextRecognizer/TextOCR: image optimization before OCR now configurable [see PR](https://github.com/RaiMan/SikuliX1/pull/280) and [in the docs](https://sikulix-2014.readthedocs.io/en/latest/textandocr.html#working-with-text-and-using-ocr-features) and [in the wiki](https://github.com/RaiMan/SikuliX1/wiki/How-to-get-the-best-from-OCR-and-text-features)
