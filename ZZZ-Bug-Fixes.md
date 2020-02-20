@@ -1,5 +1,10 @@
 ### --- Version 2.0.3
-- [FIXED: issue [#310](https://github.com/RaiMan/SikuliX1/issues/310): macOS: App.getApps(): ArrayIndexOutOfBoundsException
+- FIXED: issue [#310](https://github.com/RaiMan/SikuliX1/issues/310): macOS: App.getApps(): ArrayIndexOutOfBoundsException
+- FIXED: timed popups should work with short parameter lists --- [LP bug 688410](https://answers.launchpad.net/sikuli/+question/688410)
+- [FIXED: mouse should not move, if current mouse pos is the same as the destination](https://github.com/RaiMan/SikuliX1/commit/aa69dc2c5873b461a603cabb5f7fe58ff68ab085)
+- FIXED: [pull #300](https://github.com/RaiMan/SikuliX1/pull/300
+) [ConcurrentModificationException in RobotDesktop.keyUp()](https://github.com/RaiMan/SikuliX1/commit/1aa59b20dbdd5cefb6e68c52f083f102f51ba23d)
+- FIXED: issue [#299](https://github.com/RaiMan/SikuliX1/issues/299) [Mouse::click: given Location should not be null](https://github.com/RaiMan/SikuliX1/commit/487b8a921d7ae8f0b862d215afa83a433138e7d0) 
 ### --- Version 2.0.2
 - REVISED: saving screenshots to a given path and/or filename [see docs](https://sikulix-2014.readthedocs.io/en/latest/screen.html#capturing-taking-screenshots)
 - REVISED: TextRecognizer/TextOCR: image optimization before OCR now configurable [see PR](https://github.com/RaiMan/SikuliX1/pull/280) and [in the docs](https://sikulix-2014.readthedocs.io/en/latest/textandocr.html#working-with-text-and-using-ocr-features) and [in the wiki](https://github.com/RaiMan/SikuliX1/wiki/How-to-get-the-best-from-OCR-and-text-features)
