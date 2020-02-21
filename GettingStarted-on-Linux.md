@@ -17,7 +17,7 @@ If it helps the following bash snippet will let you launch Sikuli ...
 #
 #   ------------------------------------
 #
-##  echo  "nohup  java -jar \"${PROG_PATH}/SocketTest.jar\""   "${@}"  "  > /dev/null "
+##  echo  "nohup  java -jar \"${PROG_PATH}/sikulixide-2.0.3.jar\""   "${@}"  "  > /dev/null "
     nohup  java -jar "${PROG_PATH}/sikulixide-2.0.3.jar"  "${@}"    > /dev/null  2>&1  &
 #
 #   ------------------------------------
@@ -28,7 +28,7 @@ Obviously put your own paths in to point to where you have unzipped Sikuli and w
 
 Any paths names or environment variables needed (say a Python path) should be exported inside the script before Sikuli strats.
 
-The line beginning `nohup ...`  launches your process in the background so you can keep using the terminal.  Or you can launch this script with a `.Desktop` file.  I use "${JDK_08}" to be a specific Java release.
+The line beginning `nohup ...`  launches your process in the background.  You can keep using the terminal or  launch this script with a `.Desktop` file.  I use "${JDK_08}" to be a specific Java release.  If things go wrong comment-out the "` > /def/null`" part.
 
 ----
 to be filled
