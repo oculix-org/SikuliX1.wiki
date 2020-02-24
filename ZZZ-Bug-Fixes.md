@@ -1,3 +1,5 @@
+### --- Version 2.0.4
+- FIXED: [Python: select() did not work anymore](https://bugs.launchpad.net/sikuli/+bug/1864443)
 ### --- Version 2.0.3
 - FIXED: issue [#310](https://github.com/RaiMan/SikuliX1/issues/310): macOS: App.getApps(): ArrayIndexOutOfBoundsException
 - FIXED: timed popups should work with short parameter lists --- [LP bug 688410](https://answers.launchpad.net/sikuli/+question/688410)
