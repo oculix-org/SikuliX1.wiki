@@ -1,4 +1,5 @@
 ### --- Version 2.0.4
+- FIXED: [Docs: Code example for Settings.getOS() contains error](https://bugs.launchpad.net/sikuli/+bug/1864265)
 - FIXED: [Python: select() did not work anymore](https://bugs.launchpad.net/sikuli/+bug/1864443)
 ### --- Version 2.0.3
 - FIXED: issue [#310](https://github.com/RaiMan/SikuliX1/issues/310): macOS: App.getApps(): ArrayIndexOutOfBoundsException
