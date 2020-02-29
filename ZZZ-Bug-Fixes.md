@@ -1,4 +1,6 @@
 ### --- Version 2.0.4
+- FIXED: [Sikulix.popup(): displayed empty box](https://github.com/RaiMan/SikuliX1/commit/01309037041cd858a9d2298c4ea8c3c97f10638f)
+- FIXED: [OCR: status did not show configs](https://github.com/RaiMan/SikuliX1/commit/b4eab43cf6ecbdf08c9313439c6b236c05e39651)
 - REVISED: [WinUtil: app name comparisons should be done in lowercase](https://github.com/RaiMan/SikuliX1/commit/9e33a692211266296b80f3b41ab982c6fb6c3988)
 - FIXED: [Docs: Code example for Settings.getOS() contains error](https://bugs.launchpad.net/sikuli/+bug/1864265)
 - FIXED: [Python: select() did not work anymore](https://bugs.launchpad.net/sikuli/+bug/1864443)
