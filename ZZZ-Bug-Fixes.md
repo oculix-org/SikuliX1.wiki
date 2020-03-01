@@ -1,4 +1,5 @@
 ### --- Version 2.0.4
+- FIXED: [Extensions folder content and extensions.txt should work as intended](https://github.com/RaiMan/SikuliX1/issues/318)
 - FIXED: [Java classpath from outside should be used internally by sikulix/sikulixapi, when used from commandline](https://github.com/RaiMan/SikuliX1/issues/317)
 - FIXED: [Sikulix.popup(): displayed empty box](https://github.com/RaiMan/SikuliX1/commit/01309037041cd858a9d2298c4ea8c3c97f10638f)
 - FIXED: [OCR: status did not show configs](https://github.com/RaiMan/SikuliX1/commit/b4eab43cf6ecbdf08c9313439c6b236c05e39651)
