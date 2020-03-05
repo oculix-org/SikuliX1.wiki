@@ -1,4 +1,5 @@
 ### --- Version 2.0.4
+- FIXED: [IDE: abort key did not work while waiting for images to appear](https://bugs.launchpad.net/sikuli/+bug/1859886)
 - FIXED: [when Settings.setImageCache(0) (caching switched off) no history of images should be stored at all](https://github.com/RaiMan/SikuliX1/commit/4afb649d481ca72a8588f4373cddf6747c310c38)
 - FIXED: [highlight(0) should do nothing](https://github.com/RaiMan/SikuliX1/commit/1b34e75357faf116f3ee445b78ea669e0ff91a53)
 - ADDED: [Finder.findChanges(): PIXEL-DIFF and IMAG_DIFF can be set](https://github.com/RaiMan/SikuliX1/commit/64d5d59a6e8bfd861224b949603f3107a81c2d67)
