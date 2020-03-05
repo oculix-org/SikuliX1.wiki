@@ -1,4 +1,7 @@
 ### --- Version 2.0.4
+- FIXED: [when Settings.setImageCache(0) (caching switched off) no history of images should be stored at all](https://github.com/RaiMan/SikuliX1/commit/4afb649d481ca72a8588f4373cddf6747c310c38)
+- FIXED: [highlight(0) should do nothing](https://github.com/RaiMan/SikuliX1/commit/1b34e75357faf116f3ee445b78ea669e0ff91a53)
+- ADDED: [Finder.findChanges(): PIXEL-DIFF and IMAG_DIFF can be set](https://github.com/RaiMan/SikuliX1/commit/64d5d59a6e8bfd861224b949603f3107a81c2d67)
 - FIXED: [Extensions folder content and extensions.txt should work as intended](https://github.com/RaiMan/SikuliX1/issues/318)
 - FIXED: [Java classpath from outside should be used internally by sikulix/sikulixapi, when used from commandline](https://github.com/RaiMan/SikuliX1/issues/317)
 - FIXED: [Sikulix.popup(): displayed empty box](https://github.com/RaiMan/SikuliX1/commit/01309037041cd858a9d2298c4ea8c3c97f10638f)
