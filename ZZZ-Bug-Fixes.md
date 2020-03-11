@@ -1,4 +1,7 @@
 ### --- Version 2.0.4
+- FIXED: [issue #314: RobotDesktop: checkMousePosition possible rounding problems](https://github.com/RaiMan/SikuliX1/issues/314)
+- FIXED: [temporary - issue #326: IDE: startup: window should not be too small](https://github.com/RaiMan/SikuliX1/commit/d0391913bd1a3a79cb24051e3c6ea8b00af3d4f1)
+- CHANGE: [issue #325:  IDE: the startup process now waits for the IDE to terminate](https://github.com/RaiMan/SikuliX1/commit/f3272a179ad34a6525cb736d0fc4b4c6c5cec2b3)
 - FIXED: [IDE: abort key did not work while waiting for images to appear](https://bugs.launchpad.net/sikuli/+bug/1859886) [(commit)](https://github.com/RaiMan/SikuliX1/commit/7a8c55a9b65736be670edc32d9041d4bf865d517)
 - FIXED: [when Settings.setImageCache(0) (caching switched off) no history of images should be stored at all](https://github.com/RaiMan/SikuliX1/commit/4afb649d481ca72a8588f4373cddf6747c310c38)
 - FIXED: [highlight(0) should do nothing](https://github.com/RaiMan/SikuliX1/commit/1b34e75357faf116f3ee445b78ea669e0ff91a53)
