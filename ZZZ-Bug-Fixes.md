@@ -1,4 +1,5 @@
 ### --- Version 2.0.4
+- Fixed: IDE: run selection did not include image names, when working in thumbnail view [issue #288](https://github.com/RaiMan/SikuliX1/issues/288)
 - FIXED: [issue #314: RobotDesktop: checkMousePosition possible rounding problems](https://github.com/RaiMan/SikuliX1/issues/314)
 - FIXED: [temporary - issue #326: IDE: startup: window should not be too small](https://github.com/RaiMan/SikuliX1/commit/d0391913bd1a3a79cb24051e3c6ea8b00af3d4f1)
 - CHANGE: [issue #325:  IDE: the startup process now waits for the IDE to terminate](https://github.com/RaiMan/SikuliX1/commit/f3272a179ad34a6525cb736d0fc4b4c6c5cec2b3)
