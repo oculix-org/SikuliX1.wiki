@@ -1,4 +1,5 @@
 ### --- Version 2.0.5
+- FIXED: [Region existsText return match with wrong XY (missing relocate)](https://github.com/RaiMan/SikuliX1/issues/338)
 - FIXED: [Finder() should accept image filename string as parameter](https://github.com/RaiMan/SikuliX1/issues/332)
 ### --- Version 2.0.4
 - FIXED: [Do/SX::popAsk() should return None/null in case of closed or timed out](https://github.com/RaiMan/SikuliX1/commit/346397f582399d65b744b756b4925979315990c9)
