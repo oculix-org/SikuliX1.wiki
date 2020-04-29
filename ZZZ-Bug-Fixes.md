@@ -1,4 +1,5 @@
 ### --- Version 2.0.5
+- ADDED: OCR.Options().lightFont(): tells the optimization before OCR, that the grayscale image should be inverted
 - ADDED: [SikuliX should be able to work in a sandboxed environment (specify APPDATA folder)](https://github.com/RaiMan/SikuliX1/issues/340)
 - FIXED: [Region existsText returns match with wrong XY (missing relocate)](https://github.com/RaiMan/SikuliX1/issues/338)
 - FIXED: [Finder() should accept image filename string as parameter](https://github.com/RaiMan/SikuliX1/issues/332)
