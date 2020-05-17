@@ -23,7 +23,7 @@
 - the jar is created as `your-scripts-name_sikuli.jar` in the parent folder of your script
 - you can move it where ever you want
 
-**Run the created jar**
+### Run the created jar
 
 Currently both menu entries `Export as jar` and `Export as runnable jar` produce jars, that can be run by using
 ```
@@ -41,7 +41,7 @@ method 2: java -jar somescript_sikuli.jar parameter
 - same as for method 1
 - (only available in 2.0.5+) or a jar containing SikuliX and Jython packed together in the same folder as the runnable script jar named `sikulixjython.jar` (see `Create a sikulixjython.jar`).
 
-**Create a sikulixjython.jar (only available in 2.0.5+)**
+### Create a sikulixjython.jar (only available in 2.0.5+)
 - this jar can be used as is on systems only having a valid Java installation
 - Have a valid SikuliX installation with a `sikulixide....jar` and a `jython-standalone-2.7.1.jar`
 - start the IDE and be sure that Jython scripts are running without problems
@@ -49,7 +49,7 @@ method 2: java -jar somescript_sikuli.jar parameter
 - the creation of the jar will take a while (about 10 - 20 seconds), is reported in the status line at the bottom of the IDE (currently no progress indicator) and will end with a success/error popup
 - the created jar `sikulixjython.jar` will be in the `<appdata-folder>/SikulixStore` 
 
-**Comment on current state of development (2.0.5)**
+### Comment on current state of development (2.0.5)
 - both export concepts will be merged to one `Export to runnable` including the `.skl` variant
 - the detection of the environment will be improved
 - the possibilities to support imports of scripts and images will be improved
