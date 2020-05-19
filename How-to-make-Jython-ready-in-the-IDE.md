@@ -1,3 +1,5 @@
+**This applies also when using the API jar to run scripts from commandline using -r**
+
 If you got here, then probably because after start of the IDE you got the message<br>
 `Neither Jython nor JRuby available`<br>
 or you want to add Jython as additional scripting language to the IDE (see 1.).
