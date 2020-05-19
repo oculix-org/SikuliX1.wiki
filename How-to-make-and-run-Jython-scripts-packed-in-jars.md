@@ -5,7 +5,6 @@
 **The prerequisites:**
 - save the script to a `.sikuli` script folder
 - make sure it works and does not produce any syntax errors
-- having a folder structure inside the `.sikuli` folder is not yet supported
 
 **Imports for additional private stuff:**
 - is currently under investigation and will be improved over time
@@ -14,7 +13,7 @@
 
 **Handling of images**
 - is currently under investigation and will be improved over time
-- currently you should either have all needed images in the packed `.sikuli` folder or use the ImagePath feature to access images outside the jar
+- currently you should either have all needed images in the packed `.sikuli` folder or use the ImagePath feature to access images inside/outside the jar
 
 **Create the jar file**
 - open your script in the IDE
