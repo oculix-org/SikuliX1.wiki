@@ -50,7 +50,7 @@ This might work as well with other package managers like MacPorts, Finch, ..., b
 
 ***
 
-You have to check, wether for your Linux flavour a package OpenCV is available, that provides the needed libraries. Make sure a link to the `libopencv_java.so` is available in your loader path at runtime.
+You have to check, whether for your Linux flavour a package OpenCV is available, that provides the needed libraries. Make sure a link to the `libopencv_java.so` is available in your loader path at runtime.
 
 In doubt you have to provide it by building from the sources.
 
@@ -61,3 +61,12 @@ You might follow the before mentioned instructions or search the net.
 
 [This is an example instruction found in the net (contrib stuff not needed)](https://www.learnopencv.com/install-opencv-4-on-ubuntu-18-04/?_gl=1*hzofr5*_ga*YW1wLVA3SkUxdlVEZXduZERmVmJ0c0xIcndKdkdLWWxLVHZ5Z3pGNFFnT2FWd05pM3hLbVluMUFOUE5sMTRfckxvRHk)
 
+### Ubuntu 20.04 LTS
+
+Ubuntu 20.04 LTS provides prebuilt OpenCV packages that can run with `sikulixide-2.0.4.jar`.
+
+```
+sudo apt install libopencv4.2-java openjdk-11-jre-headless
+cd /usr/lib/jni/
+sudo ln -s libopencv_java420.so libopencv_java.so
+```
