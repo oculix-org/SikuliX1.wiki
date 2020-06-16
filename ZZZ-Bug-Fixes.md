@@ -1,4 +1,5 @@
 ### --- Version 2.0.5
+- FIXED: [Match does not act like Region using text()](https://bugs.launchpad.net/sikuli/+bug/1883605)
 - ADDED: OCR.Options().lightFont(): tells the optimization before OCR, that the grayscale image should be inverted (the fonts to read are in light color)
 - ADDED: [SikuliX should be able to work in a sandboxed environment (specify APPDATA folder)](https://github.com/RaiMan/SikuliX1/issues/340)
 - FIXED: [Region existsText returns match with wrong XY (missing relocate)](https://github.com/RaiMan/SikuliX1/issues/338)
