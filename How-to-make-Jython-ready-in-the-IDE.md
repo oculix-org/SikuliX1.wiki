@@ -8,8 +8,12 @@ Another reason might be, that you want to use your already available Jython inst
 
 **1. Adding Jython to the SikuliX setup by downloading the standalone jar-package**
 
- - download from this link:<br>
-   [Jython standalone jar package 2.7.1](https://repo1.maven.org/maven2/org/python/jython-standalone/2.7.1/jython-standalone-2.7.1.jar) (mandatory for SikuliX 2.0.4)
+ - download from these links:<br>
+   *for SikuliX 2.0.4 and earlier:*<br>
+   [Jython standalone jar package 2.7.1](https://repo1.maven.org/maven2/org/python/jython-standalone/2.7.1/jython-standalone-2.7.1.jar)<br>
+   *for SikuliX 2.0.5 and later:*<br>
+   [Jython standalone jar package 2.7.2](https://repo1.maven.org/maven2/org/python/jython-standalone/2.7.1/jython-standalone-2.7.1.jar) or/and<br>
+   [Jython slim jar package 2.7.2](https://repo1.maven.org/maven2/org/python/jython-slim/2.7.2/jython-slim-2.7.2.jar)
  - put the jar-file in the same folder as you have your sikulix.jar
  - start the IDE - it will take care for the rest
 
@@ -17,7 +21,7 @@ SikuliX will move the jar into its `<appdata>/Extensions` folder and then use it
 
 **2. Use your available Jython installation**
 
-If you already have a valid `Jython 2.7.1` installation on your system, then you can tell SikuliX to use the Jython jar package from there.
+If you already have a valid `Jython 2.7.1` (mandatory for 2.0.4) or `Jython 2.7.2` (2.0.5+) installation on your system, then you can tell SikuliX to use the Jython jar package from there.
 
 The place to do that is the file `extensions.txt` in the `<appdata>/Extensions` folder.<br>
 You might edit it in place or use the SikuliX IDE to do that.
