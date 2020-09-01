@@ -10,10 +10,11 @@ Another reason might be, that you want to use your already available Jython inst
 
  - download from these links:<br>
    *for SikuliX 2.0.4 and earlier:*<br>
-   [Jython standalone jar package 2.7.1](https://repo1.maven.org/maven2/org/python/jython-standalone/2.7.1/jython-standalone-2.7.1.jar)<br>
+   [Jython standalone jar package 2.7.1](https://repo1.maven.org/maven2/org/python/jython-standalone/2.7.1/jython-standalone-2.7.1.jar) or<br>
+   [Jython standalone jar package 2.7.2](https://repo1.maven.org/maven2/org/python/jython-standalone/2.7.2/jython-standalone-2.7.2.jar)<br>
    *for SikuliX 2.0.5 and later:*<br>
-   [Jython standalone jar package 2.7.2](https://repo1.maven.org/maven2/org/python/jython-standalone/2.7.1/jython-standalone-2.7.1.jar) or/and<br>
-   [Jython slim jar package 2.7.2](https://repo1.maven.org/maven2/org/python/jython-slim/2.7.2/jython-slim-2.7.2.jar)
+   [Jython standalone jar package 2.7.2](https://repo1.maven.org/maven2/org/python/jython-standalone/2.7.2/jython-standalone-2.7.2.jar) or<br>
+   [Jython slim jar package 2.7.2](https://repo1.maven.org/maven2/org/python/jython-slim/2.7.2/jython-slim-2.7.2.jar) (only 15MB, but not fully tested)
  - put the jar-file in the same folder as you have your sikulix.jar
  - start the IDE - it will take care for the rest
 
