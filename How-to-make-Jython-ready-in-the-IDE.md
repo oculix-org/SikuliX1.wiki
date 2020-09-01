@@ -9,7 +9,7 @@ Another reason might be, that you want to use your already available Jython inst
 **1. Adding Jython to the SikuliX setup by downloading the standalone jar-package**
 
  - download from this link:<br>
-   [Jython standalone jar package](https://repo1.maven.org/maven2/org/python/jython-standalone/2.7.1/jython-standalone-2.7.1.jar)
+   [Jython standalone jar package 2.7.1](https://repo1.maven.org/maven2/org/python/jython-standalone/2.7.1/jython-standalone-2.7.1.jar) (mandatory for SikuliX 2.0.4)
  - put the jar-file in the same folder as you have your sikulix.jar
  - start the IDE - it will take care for the rest
 
