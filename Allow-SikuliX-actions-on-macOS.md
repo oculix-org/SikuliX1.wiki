@@ -10,8 +10,13 @@ Generally the application running the SikuliX features must be allowed:
 - a private application, if you have packed the SikuliX features somehow inside an app package (Automator, JarBundler, ...)
 
 **Be aware:**<br>
-Currently The SikuliX IDE cannot be run by double-clicking the jar-file. If you do so, the critical features will not be allowed and there is no way to allow them. You must run the IDE in one of the above ways, to have a chance to allow the features. It is planned, to have an application `SikulixIDE`.<br>
+Currently the **SikuliX IDE cannot be run by double-clicking the jar-file**. If you do so, the critical features will not be allowed and there is no way to allow them. You must run the IDE in one of the above ways, to have a chance to allow the features. It is planned, to have an application `SikulixIDE`.<br>
 The same goes for private jar files, you have built containing SikuliX features.
+
+### How to get on the road
+
+**Run from a Terminal window**<br>
+At the command prompt use `java -jar <path-to>/sikulixide....jar <optional parameters>` to start/use the SikuliX IDE.
 
 ***
 ... the `System Preferences`
