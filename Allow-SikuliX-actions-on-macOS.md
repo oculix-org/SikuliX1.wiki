@@ -26,3 +26,5 @@ At the command prompt use `java -jar <path-to>/sikulixide....jar <optional param
 ... and the tab `Privacy` at `Security & Privacy`
 
 ![](https://github.com/RaiMan/SikuliX-Docs/blob/master/src/main/resources/docs/source/_images/SysPref-SecPriv-2.png)
+
+![](https://github.com/RaiMan/SikuliX-Docs/blob/master/src/main/resources/docs/source/_images/SysPref-SecPriv-5.png)
