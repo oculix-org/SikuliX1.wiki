@@ -7,7 +7,7 @@ SikuliX internally uses mouse and keyboard actions and to find images, it has to
 Generally the application running the SikuliX features must be allowed:
 - the Terminal app, if you run java from a command line 
 - the development app (IntelliJ IDEA, NetNeans, ...), if you run the stuff from there
-- a private application, if you have packed the SikuliX features somehow inside an app package (Automator, JarBundler, ...)
+- a private application, if you have packed the SikuliX features inside an app package (Automator, JarBundler, ...)
 
 **Be aware:**<br>
 Currently the **SikuliX IDE cannot be run by double-clicking the jar-file**. If you do so, the critical features will not be allowed and there is no way to allow them. You must run the IDE in one of the above ways, to have a chance to allow the features. It is planned, to have an application `SikulixIDE`.<br>
@@ -28,7 +28,7 @@ You might as well pack this into an executable shell script, that can be run by 
 **Build and use a self-created application**
 There are tools available to create a macOS application, that then can be used to run the SikuliX IDE.
 <br>**Automator** the macOS utility can be used by packing a shell script into an `SikulixIDE.app`.
-<br>**JarBundler** is an example for tools targeting more complex app implementations based on Java jars.
+<br>**[JarBundler](https://github.com/UltraMixer/JarBundler)** is an example for tools targeting more complex app implementations based on Java jars.
 <br>**TODO** You have to allow the self-created app `YouNameIt.app` to use the mentioned features
 
 ### The macOS popups you get if not allowed
