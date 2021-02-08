@@ -1,4 +1,11 @@
 ### --- Version 2.0.5
+- ADDED: macOS: react on missing Security&Privacy settings (Accessibility, ScreenRecording) ([See: Wiki post](https://github.com/RaiMan/SikuliX1/wiki/Allow-SikuliX-actions-on-macOS))
+- CHANGED: Complete jars now available for specific systems (Windows, macOS, Linux) - smaller size
+- CHANGED: OpenCV libraries (version 4.3.0) now bundled from [Maven::org.openpnp::opencv](https://github.com/openpnp/opencv)
+- CHANGED: Tess4J now version 4.5.4 (Tesseract still 4.1.x)
+- CHANGED: Jython now version 2.7.2 and bundled with the complete jars (jython-slim.jar)
+- DROPPED: JavaScript support: no longer available due to dropped engine in Java 15+ (also IDE buttons implemented using JavaScript)
+- FIXED: macOS: libtesseract.dylib must be in /usr/local/lib (workaround, should be fixed in Tess4J finally)
 - FIXED: [Match does not act like Region using text()](https://bugs.launchpad.net/sikuli/+bug/1883605)
 - ADDED: OCR.Options().lightFont(): tells the optimization before OCR, that the grayscale image should be inverted (the fonts to read are in light color)
 - ADDED: [SikuliX should be able to work in a sandboxed environment (specify APPDATA folder)](https://github.com/RaiMan/SikuliX1/issues/340)
