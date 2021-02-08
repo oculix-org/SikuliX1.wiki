@@ -5,6 +5,7 @@
 - CHANGED: Tess4J now version 4.5.4 (Tesseract still 4.1.x) [reason: issue #412](https://github.com/RaiMan/SikuliX1/issues/412)
 - CHANGED: Jython now version 2.7.2 and bundled with the complete jars (jython-slim.jar)
 - DROPPED: JavaScript support: no longer available due to dropped engine in Java 15+ (also IDE buttons implemented using JavaScript)
+- FIXED: Scripting: handling ImagePath/BundlePath correctly with nested runScript() calls (see: [last PR and some more before](https://github.com/RaiMan/SikuliX1/commit/51cf7d067318396fcd3f9c3ab0dc64abdf6b4a66))
 - FIXED: [Linux: App.open() did not work](https://github.com/RaiMan/SikuliX1/issues/366)
 - FIXED: macOS: libtesseract.dylib must be in /usr/local/lib (workaround, should be fixed in Tess4J finally) [issue #350](https://github.com/RaiMan/SikuliX1/issues/350)
 - FIXED: [Match does not act like Region using text()](https://bugs.launchpad.net/sikuli/+bug/1883605)
@@ -12,7 +13,7 @@
 - ADDED: [SikuliX should be able to work in a sandboxed environment (specify APPDATA folder)](https://github.com/RaiMan/SikuliX1/issues/340)
 - FIXED: [Region existsText returns match with wrong XY (missing relocate)](https://github.com/RaiMan/SikuliX1/issues/338)
 - FIXED: [Finder() should accept image filename string as parameter](https://github.com/RaiMan/SikuliX1/issues/332)
-- [LIST of closed issues with milestone 2.0.5](https://github.com/RaiMan/SikuliX1/milestone/7?closed=1)
+- LIST: [of closed issues with milestone 2.0.5](https://github.com/RaiMan/SikuliX1/milestone/7?closed=1)
 ### --- Version 2.0.4
 - FIXED: [Do/SX::popAsk() should return None/null in case of closed or timed out](https://github.com/RaiMan/SikuliX1/commit/346397f582399d65b744b756b4925979315990c9)
 - FIXED: IDE: run selection did not include image names, when working in thumbnail view [issue #288](https://github.com/RaiMan/SikuliX1/issues/288)
