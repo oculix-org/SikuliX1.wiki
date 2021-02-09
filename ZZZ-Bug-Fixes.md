@@ -17,6 +17,8 @@
 - FIXED: [Finder() should accept image filename string as parameter](https://github.com/RaiMan/SikuliX1/issues/332)
 - LIST: [of closed issues with milestone 2.0.5](https://github.com/RaiMan/SikuliX1/milestone/7?closed=1)
 - LIST: [of fixed LP-Bugs with milestone 2.0.5](https://bugs.launchpad.net/sikuli/+bugs?field.searchtext=&orderby=-importance&field.status%3Alist=FIXCOMMITTED&field.status%3Alist=FIXRELEASED&assignee_option=any&field.assignee=&field.bug_reporter=&field.bug_commenter=&field.subscriber=&field.structural_subscriber=&field.milestone%3Alist=90271&field.tag=&field.tags_combinator=ANY&field.has_cve.used=&field.omit_dupes.used=&field.omit_dupes=on&field.affects_me.used=&field.has_patch.used=&field.has_branches.used=&field.has_branches=on&field.has_no_branches.used=&field.has_no_branches=on&field.has_blueprints.used=&field.has_blueprints=on&field.has_no_blueprints.used=&field.has_no_blueprints=on&search=Search)
+
+***
 ### --- Version 2.0.4
 - FIXED: [Do/SX::popAsk() should return None/null in case of closed or timed out](https://github.com/RaiMan/SikuliX1/commit/346397f582399d65b744b756b4925979315990c9)
 - FIXED: IDE: run selection did not include image names, when working in thumbnail view [issue #288](https://github.com/RaiMan/SikuliX1/issues/288)
@@ -34,6 +36,8 @@
 - REVISED: [WinUtil: app name comparisons should be done in lowercase](https://github.com/RaiMan/SikuliX1/commit/9e33a692211266296b80f3b41ab982c6fb6c3988)
 - FIXED: [Docs: Code example for Settings.getOS() contains error](https://bugs.launchpad.net/sikuli/+bug/1864265)
 - FIXED: [Python: select() did not work anymore](https://bugs.launchpad.net/sikuli/+bug/1864443)
+
+***
 ### --- Version 2.0.3
 - FIXED: issue [#310](https://github.com/RaiMan/SikuliX1/issues/310): macOS: App.getApps(): ArrayIndexOutOfBoundsException
 - FIXED: timed popups should work with short parameter lists --- [LP bug 688410](https://answers.launchpad.net/sikuli/+question/688410)
@@ -41,6 +45,8 @@
 - FIXED: [pull #300](https://github.com/RaiMan/SikuliX1/pull/300
 ) [ConcurrentModificationException in RobotDesktop.keyUp()](https://github.com/RaiMan/SikuliX1/commit/1aa59b20dbdd5cefb6e68c52f083f102f51ba23d)
 - FIXED: issue [#299](https://github.com/RaiMan/SikuliX1/issues/299) [Mouse::click: given Location should not be null](https://github.com/RaiMan/SikuliX1/commit/487b8a921d7ae8f0b862d215afa83a433138e7d0) 
+
+***
 ### --- Version 2.0.2
 - REVISED: saving screenshots to a given path and/or filename [see docs](https://sikulix-2014.readthedocs.io/en/latest/screen.html#capturing-taking-screenshots)
 - REVISED: TextRecognizer/TextOCR: image optimization before OCR now configurable [see PR](https://github.com/RaiMan/SikuliX1/pull/280) and [in the docs](https://sikulix-2014.readthedocs.io/en/latest/textandocr.html#working-with-text-and-using-ocr-features) and [in the wiki](https://github.com/RaiMan/SikuliX1/wiki/How-to-get-the-best-from-OCR-and-text-features)
@@ -68,5 +74,6 @@
 - [CHANGED: Always throw exception if in headless mode, not only when running IDE](https://github.com/RaiMan/SikuliX1/commit/7b1b658d52e999bd529488c85a98777ad8a6508c)
 - [FIXED: possible NPE with multi-monitor at start-up](https://github.com/RaiMan/SikuliX1/commit/c280717b9b9fab2e92610832ed6b8f0c216de112)
 
+***
 ### --- Version 2.0.0
 [look here for a list of fixes](https://bugs.launchpad.net/sikuli/+bugs?field.searchtext=&orderby=-importance&field.status%3Alist=FIXRELEASED&assignee_option=any&field.assignee=&field.bug_reporter=&field.bug_commenter=&field.subscriber=&field.structural_subscriber=&field.milestone%3Alist=63602&field.tag=&field.tags_combinator=ANY&field.has_cve.used=&field.omit_dupes.used=&field.omit_dupes=on&field.affects_me.used=&field.has_patch.used=&field.has_branches.used=&field.has_branches=on&field.has_no_branches.used=&field.has_no_branches=on&field.has_blueprints.used=&field.has_blueprints=on&field.has_no_blueprints.used=&field.has_no_blueprints=on&search=Search)
