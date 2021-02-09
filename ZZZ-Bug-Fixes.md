@@ -17,6 +17,7 @@
 - FIXED: [Region existsText returns match with wrong XY (missing relocate)](https://github.com/RaiMan/SikuliX1/issues/338)
 - FIXED: [Finder() should accept image filename string as parameter](https://github.com/RaiMan/SikuliX1/issues/332)
 - LIST: [of closed issues with milestone 2.0.5](https://github.com/RaiMan/SikuliX1/milestone/7?closed=1)
+- LIST: [of fixed LP-Bugs with milestone 2.0.5](https://bugs.launchpad.net/sikuli/+bugs?field.searchtext=&orderby=-importance&field.status%3Alist=FIXCOMMITTED&field.status%3Alist=FIXRELEASED&assignee_option=any&field.assignee=&field.bug_reporter=&field.bug_commenter=&field.subscriber=&field.structural_subscriber=&field.milestone%3Alist=90271&field.tag=&field.tags_combinator=ANY&field.has_cve.used=&field.omit_dupes.used=&field.omit_dupes=on&field.affects_me.used=&field.has_patch.used=&field.has_branches.used=&field.has_branches=on&field.has_no_branches.used=&field.has_no_branches=on&field.has_blueprints.used=&field.has_blueprints=on&field.has_no_blueprints.used=&field.has_no_blueprints=on&search=Search)
 ### --- Version 2.0.4
 - FIXED: [Do/SX::popAsk() should return None/null in case of closed or timed out](https://github.com/RaiMan/SikuliX1/commit/346397f582399d65b744b756b4925979315990c9)
 - FIXED: IDE: run selection did not include image names, when working in thumbnail view [issue #288](https://github.com/RaiMan/SikuliX1/issues/288)
