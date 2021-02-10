@@ -1,1 +1,0 @@
-[List of bugs, enhancements and fixes ](https://github.com/RaiMan/SikuliX1/milestone/2)
