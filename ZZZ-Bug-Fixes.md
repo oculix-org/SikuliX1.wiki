@@ -10,7 +10,7 @@
 - CHANGED: Tess4J now version 4.5.4 (Tesseract still 4.1.x) [reason: issue #412](https://github.com/RaiMan/SikuliX1/issues/412)
 - CHANGED: Jython now version 2.7.2 and bundled with the complete jars (jython-slim.jar)
 - DROPPED: JavaScript support: no longer available due to [dropped engine in Java 15+](https://github.com/RaiMan/SikuliX1/issues/383) (also IDE buttons implemented using JavaScript)
-- FIXED: Scripting: handling ImagePath/BundlePath correctly with nested runScript() calls (see: [last PR and some more before](https://github.com/RaiMan/SikuliX1/commit/51cf7d067318396fcd3f9c3ab0dc64abdf6b4a66))
+- FIXED: Scripting: handling ImagePath/BundlePath correctly with nested runScript() calls (see: [last PR and some more before](https://github.com/RaiMan/SikuliX1/commit/51cf7d067318396fcd3f9c3ab0dc64abdf6b4a66)) ([issue LP bug](https://bugs.launchpad.net/sikuli/+bug/1915397))
 - FIXED: [Linux: App.open() did not work](https://github.com/RaiMan/SikuliX1/issues/366)
 - FIXED: macOS: libtesseract.dylib must be in /usr/local/lib (workaround, should be fixed in Tess4J finally) [issue #350](https://github.com/RaiMan/SikuliX1/issues/350)
 - FIXED: [Match does not act like Region using text()](https://bugs.launchpad.net/sikuli/+bug/1883605)
