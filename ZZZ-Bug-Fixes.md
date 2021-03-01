@@ -1,4 +1,4 @@
-### --- Version 2.0.5 (planned for March 1st 2021)
+### --- Version 2.0.5 (released March 1st 2021)
 - OPEN ISSUES: [GitHub](https://github.com/RaiMan/SikuliX1/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.0.5)
 - OPEN ISSUES: [Launchpad Bugs](https://bugs.launchpad.net/sikuli/+bugs?field.searchtext=&field.status%3Alist=INPROGRESS&field.status%3Alist=INCOMPLETE_WITH_RESPONSE&field.status%3Alist=INCOMPLETE_WITHOUT_RESPONSE&assignee_option=any&field.assignee=&field.bug_reporter=&field.bug_commenter=&field.subscriber=&field.structural_subscriber=&field.milestone%3Alist=90271&field.tag=&field.tags_combinator=ANY&field.has_cve.used=&field.omit_dupes.used=&field.omit_dupes=on&field.affects_me.used=&field.has_patch.used=&field.has_branches.used=&field.has_branches=on&field.has_no_branches.used=&field.has_no_branches=on&field.has_blueprints.used=&field.has_blueprints=on&field.has_no_blueprints.used=&field.has_no_blueprints=on&search=Search&orderby=-importance&start=0)
 
