@@ -3,6 +3,7 @@
 - OPEN ISSUES: [Launchpad Bugs](https://bugs.launchpad.net/sikuli/+bugs?field.searchtext=&field.status%3Alist=INPROGRESS&field.status%3Alist=INCOMPLETE_WITH_RESPONSE&field.status%3Alist=INCOMPLETE_WITHOUT_RESPONSE&assignee_option=any&field.assignee=&field.bug_reporter=&field.bug_commenter=&field.subscriber=&field.structural_subscriber=&field.milestone%3Alist=90271&field.tag=&field.tags_combinator=ANY&field.has_cve.used=&field.omit_dupes.used=&field.omit_dupes=on&field.affects_me.used=&field.has_patch.used=&field.has_branches.used=&field.has_branches=on&field.has_no_branches.used=&field.has_no_branches=on&field.has_blueprints.used=&field.has_blueprints=on&field.has_no_blueprints.used=&field.has_no_blueprints=on&search=Search&orderby=-importance&start=0)
 
 ***
+- REVISED: ImagePath: completely revised and convenience features added ([see docs](https://sikulix-2014.readthedocs.io/en/latest/scripting.html#image-search-path-where-sikulix-looks-for-image-files))
 - ADDED: Region: waitBest(waitTime, image...) and WaitAny(waitTime, image...) returning after first match, waiting max. waitime ([issue](https://github.com/RaiMan/SikuliX1/issues/422))
 - REVISED: command line -r now works according to the docs ([issue](https://github.com/RaiMan/SikuliX1/issues/410))
 - ADDED: experimental Python bridge based on py4j ([issue](https://github.com/RaiMan/SikuliX1/issues/419))
