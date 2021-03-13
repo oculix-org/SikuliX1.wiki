@@ -1,3 +1,5 @@
+**The complete approach is [currently evaluated again](https://github.com/RaiMan/SikuliX1/issues/429)**
+
 ### Background
 
 On newer macOS versions when using the SikuliX IDE or your own application, that internally uses SikuliX features, you might get system popups, that tell you, that something is not allowed.
