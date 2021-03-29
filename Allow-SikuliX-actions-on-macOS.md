@@ -1,4 +1,6 @@
-**The complete approach is [currently evaluated again](https://github.com/RaiMan/SikuliX1/issues/429)**
+**Be aware:** The behavior is slightly different between using Java 8 and using Java 9+
+
+**Recommendation:** Use Java 11 from [AdoptOpenJDK](https://adoptopenjdk.net)
 
 ### Background
 
@@ -6,8 +8,9 @@ On newer macOS versions when using the SikuliX IDE or your own application, that
 
 SikuliX internally uses mouse and keyboard actions and to find images, it has to take screenshots. These features have to be explicitly allowed for an application. The place to do it is in `System Preferences -> Security & Privacy`.
 
-Generally the application running the SikuliX features must be allowed:
-- the Terminal app, if you run java from a command line 
+Generally the application running the SikuliX features must be allowed for:
+- Java 8: the java executable running from a Terminal window
+- Java 9+: (recommended Java 11) the Terminal app running Java/SikuliX from a Terminal window 
 - the development app (IntelliJ IDEA, NetNeans, ...), if you run the stuff from there
 - a private application, if you have packed the SikuliX features inside an app package (Automator, JarBundler, ...)
 
@@ -15,19 +18,38 @@ Generally the application running the SikuliX features must be allowed:
 Currently the **SikuliX IDE cannot be run by double-clicking the jar-file**. If you do so, the critical features will not be allowed and there is no way to allow them. You must run the IDE in one of the above ways, to have a chance to allow the features. It is planned, to have an application `SikulixIDE`.<br>
 The same goes for private jar files, you have built containing SikuliX features.
 
-### How to get on the road
-
-**Run from a Terminal window**<br>
+### How to get on the road running SikuliX from a Terminal window
 At the command prompt use<br>
 `java -jar <path-to>/sikulixide....jar <optional parameters>`<br>
 to start/use the SikuliX IDE.<br>
-You might as well pack this into an executable shell script, that can be run by double-click.<br>
-**TODO** You have to allow `Terminal.app` to use the mentioned features
+You might as well pack this into an executable shell script, that can be run by double-click.
 
-**Run from inside of a development application**<br>
+**TODO** Java 11: You have to allow `Terminal.app` to use the mentioned features<br>
+**TODO** Java 8: You have to allow `the java executable` to use the mentioned features
+
+**These are the steps to get a clean situation**
+
+- in any case stop the Terminal app completely (Quit!)
+
+- when you want to run the SikuliX IDE from a Terminal using Java 8
+  - first in SysPrefs remove all entries with the name java (using - button)
+  - then use the + button to add java again: in the file dialog navigate to the respective java executable (..../bin/java)
+
+- when you want to run the SikuliX IDE from a Terminal using Java 11+
+  - first in SysPrefs remove the entry with the name Terminal (using - button)
+  - then use the + button to add Terminal again: in the file dialog navigate to the Terminal.app
+
+- Then do this in both cases
+  - do the above steps for Accessibility and Screenrecording
+  - start a Terminal window
+  - run the Java command to start the SikuliX IDE
+
+[A discussion about the complete approach](https://github.com/RaiMan/SikuliX1/issues/429)
+
+### When running from inside a development application**<br>
 **TODO** You have to allow the dev app `YouNameIt.app` to use the mentioned features
 
-**Build and use a self-created application**
+### When building and running a self-created application**
 There are tools available to create a macOS application, that then can be used to run the SikuliX IDE.
 <br>**Automator** the macOS utility can be used by packing a shell script into an `SikulixIDE.app`.
 <br>**[JarBundler](https://github.com/UltraMixer/JarBundler)** is an example for tools targeting more complex app implementations based on Java jars.
