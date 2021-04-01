@@ -2,6 +2,10 @@
 
 **Recommendation:** Use Java 11 from [AdoptOpenJDK](https://adoptopenjdk.net)
 
+**SysPrefs** here means `System Preferences -> Security & Privacy`<br> 
+with the relevant entries `Accessibility` and `Screen Recording`<br>
+(see the images at the end of this text) 
+
 ### Background
 
 On newer macOS versions when using the SikuliX IDE or your own application, that internally uses SikuliX features, you might get system popups, that tell you, that something is not allowed.
@@ -17,6 +21,60 @@ Generally the application running the SikuliX features must be allowed for:
 **Be aware:**<br>
 Currently the **SikuliX IDE cannot be run by double-clicking the jar-file**. If you do so, the critical features will not be allowed and there is no way to allow them. You must run the IDE in one of the above ways, to have a chance to allow the features. It is planned, to have an application `SikulixIDE`.<br>
 The same goes for private jar files, you have built containing SikuliX features.
+
+### Some information about Java on macOS
+
+#### Which Java versions do you have on your machine?
+
+In a Terminal window run:<br>
+`/usr/libexec/java_home -V`
+
+... reveals something like this:
+```
+    16 (x86_64) "AdoptOpenJDK" - "AdoptOpenJDK 16" /Library/Java/JavaVirtualMachines/adoptopenjdk-16.jdk/Contents/Home
+    11.0.10 (x86_64) "AdoptOpenJDK" - "AdoptOpenJDK 11" /Library/Java/JavaVirtualMachines/adoptopenjdk-11.jdk/Contents/Home
+    1.8.261.12 (x86_64) "Oracle Corporation" - "Java" /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
+    1.8.0_282 (x86_64) "AdoptOpenJDK" - "AdoptOpenJDK 8" /Library/Java/JavaVirtualMachines/adoptopenjdk-8.jdk/Contents/Home
+```
+
+meaning per line:<br>
+`version number`  `(architecture)`  `"vendor name"` `"version name"` `/Library/.... where it is stored`
+
+In a fresh Terminal window the command `java ...` always runs the Java version with the highest version number (16 in this case).
+
+The dotted sections are respected: `1.8.261.12` is higher than `1.8.0_282`
+
+#### How to select a specific Java version
+
+If you have more than one Java version available (as in this example), you can select in a Terminal window, which version to use.
+
+You do this, by setting the `JAVA_HOME` environment variable:<br>
+`export JAVA_HOME=/Library/...`<br>
+using one of the above locations.
+
+or you simply use: `/Library/.../bin/java` to run the specific version
+
+As a shortcut you can use the following command to set `JAVA_HOME`:
+```
+export JAVA_HOME=`/usr/libexec/java_home -v VERSION`
+```
+... where VERSION is one of the listed version numbers. 
+Abbreviations work: the match works left to right and selects the highest version of the matches
+- `... -v 1` will select `16`
+- `... -v 11` will select `11`
+- `... -v 1.8` will select `1.8.261.12`
+- `... -v 1.8.0` will select `1.8.0_282`
+
+Or directly as a java command:
+```
+`/usr/libexec/java_home -v 1.8.0`/bin/java -version`
+
+openjdk version "1.8.0_282"
+OpenJDK Runtime Environment (AdoptOpenJDK)(build 1.8.0_282-b08)
+OpenJDK 64-Bit Server VM (AdoptOpenJDK)(build 25.282-b08, mixed mode)
+```
+
+You might pack all this into shell scripts or even create an Automator app.
 
 ### How to get on the road running SikuliX from a Terminal window
 At the command prompt use<br>
