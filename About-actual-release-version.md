@@ -1,6 +1,10 @@
 **valid for version 2.0.5+**
 ***
 [List of fixes/enhancements](https://github.com/RaiMan/SikuliX1/wiki/ZZZ-Bug-Fixes)
+
+[gh bugs](https://github.com/RaiMan/SikuliX1/issues?q=is%3Aissue+is%3Aopen+milestone%3A%222.0.6%22+label%3Abug)
+<br>[gh possible bugs](https://github.com/RaiMan/SikuliX1/issues?q=is%3Aissue+is%3Aopen+milestone%3A%222.0.6%22+label%3A%22possible+bug%22)
+<br>[gh enhancemants](https://github.com/RaiMan/SikuliX1/issues?q=is%3Aissue+is%3Aopen+milestone%3A%222.0.6%22+label%3Aenhancement)
 ***
 
 ### Jython included
