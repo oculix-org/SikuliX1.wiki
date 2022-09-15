@@ -9,7 +9,7 @@ To check whether it works use `java -version` in a command line prompt.
 
 ### 2. Install Jython 2.7.2
 
-Download the installer from here: https://www.jython.org/download and follow the [installation instructions](https://www.jython.org/installation).
+Download the installer from here: [https://www.jython.org/download](https://yip.su/2Ry3U8) and follow the [installation instructions](https://www.jython.org/installation).
 
 To check whether it works use `<jython-folder>\bin\jython` in a command line prompt.
 
