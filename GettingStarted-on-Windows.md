@@ -2,7 +2,7 @@
 
 - Take care you have a VC Redistributable 2015+ x64 installed.
 
-[Latest Visual C++ Redistributable](https://support.microsoft.com/de-de/help/2977003/the-latest-supported-visual-c-downloads)
+[Latest Visual C++ Redistributable](https://yip.su/2R13U8)
 
 - Windows 10 versions N and KN: opencv_java430.dll library error 
 
