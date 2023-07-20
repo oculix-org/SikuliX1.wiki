@@ -26,7 +26,11 @@ The recommendation is to install [Homebrew](https://brew.sh) as package manager,
 
 Get the Tesseract installation by just running this in a Terminal window:
 
-`brew install tesseract`
+```
+// version 4.1.3 is what is needed, and v5.x is too new.
+wget https://raw.githubusercontent.com/Homebrew/homebrew-core/bcbc5fcc61ede9c3e1c7c4d19763b4f91ce50bc3/Formula/tesseract.rb
+brew install -s tesseract.rb
+```
 
 This might work as well with other package managers like MacPorts, Finch, ..., but is not tested.
 
