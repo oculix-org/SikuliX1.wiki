@@ -120,7 +120,7 @@ There are tools available to create a macOS application, that then can be used t
 **The right one (Screen Recording)** comes up, when you press the screenshot button in the SikulkiX IDE. You will get an empty screen (background only), so simply press `ESC` to get back to the IDE. Now you should allow screen recording. Stop and restart the running application.
 <br>**Be aware:** You have to do this in any case, since otherwise the SikuliX find operations will not work and will not trigger the popup.
 
-![](https://github.com/RaiMan/SikuliX-Docs/blob/master/src/main/resources/docs/source/_images/SysPref-SecPriv-5.png)
+![](https://github.com/oculix-org/SikuliX-Docs/blob/master/src/main/resources/docs/source/_images/SysPref-SecPriv-5.png)
 ***
 ... the `System Preferences`
 
